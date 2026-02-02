@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Upright Overhead Doors' gallery of modern garage door and commercial gate installations across Ottawa, Kanata, Nepean, and Orleans.">
+    <title>Gallery - Upright Overhead Doors | Ottawa Garage Door & Commercial Gate Projects</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="canonical" href="https://uprightoverheaddoors.ca/gallery.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .portfolio-filters { display: flex; justify-content: center; gap: 12px; margin-bottom: 60px; flex-wrap: wrap; }
+        .filter-btn { padding: 10px 24px; border: 2px solid var(--color-border); background: var(--color-white); color: var(--color-text); font-size: 14px; font-weight: 500; cursor: pointer; transition: var(--transition); }
+        .filter-btn:hover, .filter-btn.active { background: var(--color-primary); color: var(--color-white); border-color: var(--color-primary); }
+        .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .portfolio-item { position: relative; overflow: hidden; aspect-ratio: 4/3; cursor: pointer; background: var(--color-light-gray); }
+        .portfolio-item img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+        .portfolio-item:hover img { transform: scale(1.05); }
+        .portfolio-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: var(--color-white); padding: 30px 24px; transform: translateY(100%); transition: var(--transition); }
+        .portfolio-item:hover .portfolio-overlay { transform: translateY(0); }
+        .portfolio-location { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--color-gold); margin-bottom: 8px; }
+        .portfolio-title { font-family: var(--font-heading); font-size: 22px; font-weight: 500; margin-bottom: 6px; }
+        .portfolio-category { font-size: 14px; opacity: 0.9; }
+        @media (max-width: 1024px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) { .portfolio-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="images/Logo_2.png" alt="Upright Overhead Doors Logo" style="height: 50px; width: auto;"></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:6138671461" class="phone-link"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14.5 11.28V13.28C14.5 13.5505 14.3946 13.8096 14.2071 14.0021C14.0196 14.1946 13.7652 14.3049 13.5 14.31C13.21 14.3153 12.92 14.2653 12.65 14.16C10.0357 13.1955 7.72261 11.5544 5.93 9.39C3.77382 7.59743 2.13254 5.28434 1.17 2.67C1.06454 2.40005 1.01463 2.11005 1.02 1.82C1.02514 1.55478 1.13537 1.30043 1.32785 1.11285C1.52033 0.925268 1.77968 0.820143 2.05 0.82H4.05C4.31289 0.817442 4.56787 0.912127 4.76497 1.08653C4.96206 1.26094 5.08753 1.50465 5.12 1.77C5.18 2.3 5.29 2.82 5.45 3.33C5.52402 3.55625 5.52708 3.80094 5.45863 4.02908C5.39019 4.25722 5.25382 4.45798 5.07 4.61L4.26 5.42C6.01667 7.58667 8.23333 9.80333 10.4 11.56L11.21 10.75C11.3621 10.5662 11.5628 10.4298 11.791 10.3614C12.0191 10.2929 12.2638 10.296 12.49 10.37C13 10.53 13.52 10.64 14.05 10.7C14.3184 10.7329 14.5648 10.8607 14.7399 11.0611C14.915 11.2616 15.0074 11.5202 15 11.786V11.28Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>(613) 867-1461</a>
+                <a href="contact.html" class="btn-primary">Get Free Quote</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <p class="page-hero-label">OUR WORK</p>
+            <h1 class="page-hero-title">Gallery</h1>
+            <p class="page-hero-subtitle">Explore our collection of garage door and commercial gate installations across Ottawa.</p>
+        </div>
+    </section>
+
+    <section style="padding: 100px 0; background: var(--color-white);">
+        <div class="container">
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="contemporary">Contemporary</button>
+                <button class="filter-btn" data-filter="insulated">Insulated</button>
+                <button class="filter-btn" data-filter="custom">Custom</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="contemporary">
+                    <img src="images/House_1.jpg" alt="Contemporary Aluminum Door">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">KANATA</p>
+                        <h3 class="portfolio-title">Contemporary Aluminum & Glass</h3>
+                        <p class="portfolio-category">Full-view modern door with aluminum frame and clear glass panels.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="insulated">
+                    <img src="images/black_16x7_with_windows.jpg" alt="Insulated Residential Door">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">BARRHAVEN</p>
+                        <h3 class="portfolio-title">Insulated Residential Door</h3>
+                        <p class="portfolio-category">Energy-efficient insulated door with traditional raised panel design.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="custom">
+                    <img src="images/Brown_16x8.jpg" alt="Custom Modern Design">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">NEPEAN</p>
+                        <h3 class="portfolio-title">Custom Modern Design</h3>
+                        <p class="portfolio-category">Custom contemporary door designed to match home architecture.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="contemporary">
+                    <img src="images/House_2.jpg" alt="Black Modern Door">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">ORLEANS</p>
+                        <h3 class="portfolio-title">Sleek Black Modern</h3>
+                        <p class="portfolio-category">Contemporary matte black door with horizontal grooves.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="insulated">
+                    <img src="images/1000021372.jpg" alt="Wood-Tone Insulated">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">GLOUCESTER</p>
+                        <h3 class="portfolio-title">Wood-Tone Insulated</h3>
+                        <p class="portfolio-category">Insulated door with natural wood grain finish and window inserts.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="custom">
+                    <img src="images/Screenshot_2025-12-04_121032.png" alt="Custom Carriage Style">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">STITTSVILLE</p>
+                        <h3 class="portfolio-title">Custom Carriage Style</h3>
+                        <p class="portfolio-category">Carriage house design with decorative hardware and windows.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="contemporary">
+                    <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=600&h=450&fit=crop" alt="White Contemporary">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">OTTAWA</p>
+                        <h3 class="portfolio-title">Clean White Contemporary</h3>
+                        <p class="portfolio-category">Minimalist white door with frosted glass windows.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="insulated">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=600&h=450&fit=crop" alt="Insulated Steel">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">KANATA</p>
+                        <h3 class="portfolio-title">Premium Insulated Steel</h3>
+                        <p class="portfolio-category">High R-value insulated steel construction with modern finish.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="custom">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=450&fit=crop" alt="Designer Custom">
+                    <div class="portfolio-overlay">
+                        <p class="portfolio-location">NEPEAN</p>
+                        <h3 class="portfolio-title">Designer Custom Build</h3>
+                        <p class="portfolio-category">Unique custom design with mixed materials and artistic details.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container-narrow">
+            <h2 class="cta-title">Ready for Your Custom Door?</h2>
+            <p class="cta-subtitle">Call for a free consultation and see how we can transform your home.</p>
+            <a href="contact.html" class="btn-outline">GET FREE QUOTE</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="footer-logo" style="color: #fff; font-family: var(--font-heading); font-size: 32px; font-weight: 600; letter-spacing: 2px; margin-bottom: 20px;">UPRIGHT OVERHEAD DOORS</h3>
+                    <p class="footer-tagline">Professional garage door and commercial gate installation and service in Ottawa and Nepean. Modern designs, precision installation, lasting results.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14.5 11.28V13.28C14.5 13.5505 14.3946 13.8096 14.2071 14.0021C14.0196 14.1946 13.7652 14.3049 13.5 14.31C13.21 14.3153 12.92 14.2653 12.65 14.16C10.0357 13.1955 7.72261 11.5544 5.93 9.39C3.77382 7.59743 2.13254 5.28434 1.17 2.67C1.06454 2.40005 1.01463 2.11005 1.02 1.82C1.02514 1.55478 1.13537 1.30043 1.32785 1.11285C1.52033 0.925268 1.77968 0.820143 2.05 0.82H4.05C4.31289 0.817442 4.56787 0.912127 4.76497 1.08653C4.96206 1.26094 5.08753 1.50465 5.12 1.77C5.18 2.3 5.29 2.82 5.45 3.33C5.52402 3.55625 5.52708 3.80094 5.45863 4.02908C5.39019 4.25722 5.25382 4.45798 5.07 4.61L4.26 5.42C6.01667 7.58667 8.23333 9.80333 10.4 11.56L11.21 10.75C11.3621 10.5662 11.5628 10.4298 11.791 10.3614C12.0191 10.2929 12.2638 10.296 12.49 10.37C13 10.53 13.52 10.64 14.05 10.7C14.3184 10.7329 14.5648 10.8607 14.7399 11.0611C14.915 11.2616 15.0074 11.5202 15 11.786V11.28Z" stroke="currentColor" stroke-width="1.5"/></svg><a href="tel:6138671461">(613) 867-1461</a></li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.66667 2.66667H13.3333C14.0667 2.66667 14.6667 3.26667 14.6667 4V12C14.6667 12.7333 14.0667 13.3333 13.3333 13.3333H2.66667C1.93333 13.3333 1.33333 12.7333 1.33333 12V4C1.33333 3.26667 1.93333 2.66667 2.66667 2.66667Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.6667 4L8 8.66667L1.33333 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><a href="mailto:krystin.walker@uprightoverheaddoors.com">krystin.walker@uprightoverheaddoors.com</a></li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 6.66667C14 11.3333 8 15.3333 8 15.3333C8 15.3333 2 11.3333 2 6.66667C2 5.07536 2.63214 3.54927 3.75736 2.42405C4.88258 1.29883 6.40869 0.666672 8 0.666672C9.59131 0.666672 11.1174 1.29883 12.2426 2.42405C13.3679 3.54927 14 5.07536 14 6.66667Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 8.66667C9.10457 8.66667 10 7.77124 10 6.66667C10 5.5621 9.10457 4.66667 8 4.66667C6.89543 4.66667 6 5.5621 6 6.66667C6 7.77124 6.89543 8.66667 8 8.66667Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Serving Ottawa & Nepean, Ontario</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Upright Overhead Doors. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
